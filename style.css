@@ -1,0 +1,35 @@
+body {
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    margin-top: 15px;
+}
+
+main {
+    border-radius: 7%;
+    display: block;
+    width: 30vw;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+form {
+    font-family: sans-serif;
+    margin: 10px;
+}
+
+button {
+    cursor: pointer;
+    background-color: cornflowerblue;
+    color: white;
+    border: none;
+    border-radius: 20%;
+    padding: 6px 12px;
+}
+
+#aviso {
+    color: red;
+}
